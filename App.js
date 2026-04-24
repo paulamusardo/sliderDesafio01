@@ -1,21 +1,11 @@
 import React, { useState } from 'react';
-import { 
-  View, 
-  Text, 
-  Image, 
-  TouchableHighlight, 
-  TextInput, 
-  Alert, 
-  StyleSheet, 
-  SafeAreaView 
-} from 'react-native';
+import { View, Text, Image, TouchableHighlight, TextInput, Alert,  StyleSheet, SafeAreaView } from 'react-native';
 import Slider from '@react-native-community/slider';
 
 // ==========================================
-// 1. COMPONENTE CABEÇALHO
+// CABEÇALHO
 // ==========================================
 function Cabecalho() {
-  // Substitua o link abaixo pela sua imagem (ou use require('./img/logo1.png') se for local)
   let logo1 = { uri: 'https://cdn-icons-png.flaticon.com/512/3242/3242120.png' }; 
   let texto = "Componente Slider";
 
@@ -28,11 +18,11 @@ function Cabecalho() {
 }
 
 // ==========================================
-// 2. COMPONENTE CONTEÚDO
+// CONTEÚDO
 // ==========================================
 function Conteudo() {
-  let corInicialFundoApp = '#FFC0CB'; // Pink
-  let corInicialTxtConteudo = '#C71585'; // MediumVioletRed
+  let corInicialFundoApp = '#FFC0CB'; 
+  let corInicialTxtConteudo = '#C71585'; 
 
   const [corFundoCxTxt, setCorFundoCxTxt] = useState('#FFF0F5');
   const [corDeFundoApp, setCorFundoApp] = useState(corInicialFundoApp);
@@ -116,7 +106,7 @@ function Conteudo() {
 }
 
 // ==========================================
-// 3. COMPONENTE RODAPÉ
+// RODAPÉ
 // ==========================================
 function Rodape() {
   let logo2 = { uri: 'https://cdn-icons-png.flaticon.com/512/3242/3242120.png' }; 
@@ -125,7 +115,6 @@ function Rodape() {
     <View style={estilos.rodape}>
       <View style={{ flexDirection: "row", alignItems: "center" }}>
         <Image source={logo2} style={estilos.imgRodape} />
-        {/* === SEU NOME AQUI === */}
         <Text style={estilos.textoRodape}>Paula Musardo</Text>
       </View>
       <Text style={estilos.textoRodape}>2026</Text>
@@ -134,7 +123,7 @@ function Rodape() {
 }
 
 // ==========================================
-// 4. COMPONENTE PRINCIPAL (APP)
+// PRINCIPAL (APP)
 // ==========================================
 export default function App() {
   return (
@@ -147,12 +136,12 @@ export default function App() {
 }
 
 // ==========================================
-// 5. ESTILOS
+// ESTILOS
 // ==========================================
 const estilos = StyleSheet.create({
   area_fundo: {
     flex: 1,
-    backgroundColor: '#FF69B4', // Rosa choque
+    backgroundColor: '#FF69B4',
   },
   cabecalho: {
     alignItems: 'center',
@@ -164,7 +153,7 @@ const estilos = StyleSheet.create({
     height: 80,
     borderRadius: 40,
     marginBottom: 10,
-    backgroundColor: '#fff' // Fundo branco caso a imagem seja vazada
+    backgroundColor: '#fff' 
   },
   textoCabecalho: {
     fontSize: 24,
